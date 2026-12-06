@@ -1,6 +1,7 @@
 resource "azurerm_resource_group" "ml_rg" {
-  name     = var.resource_group_name
-  location = var.location
+    for_each = var.rg-names
+  name     = each.value.name
+  location = each.value.location
 }
 
 
