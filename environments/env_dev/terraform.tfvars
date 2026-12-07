@@ -17,7 +17,7 @@ storage_account_names = {
 
 key_vault_names = {
   kv1 = {
-    name                = "kpmlopskeyvault1"
+    name                = "kpmlopskeyvault2026"
     location            = "East US"
     resource_group_name = "MLOps-rg1"
     sku_name            = "standard"
@@ -38,7 +38,7 @@ workspace_names = {
     location            = "East US"
     resource_group_name = "MLOps-rg1"
     storage_account_name = "kpmlopsstorage1"
-    key_vault_name       = "kpmlopskeyvault1"
+    key_vault_name       = "kpmlopskeyvault2026"
     application_insights_name = "kpmlopsappinsights1"
   }
 }
