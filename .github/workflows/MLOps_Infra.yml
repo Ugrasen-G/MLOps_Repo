@@ -48,10 +48,13 @@ jobs:
         run: terraform validate
 
       - name: Terraform plan
-        run: terraform plan
+        run: terraform plan -input=false -out=tfplan
 
       - name: Terraform apply
-        run: terraform apply -auto-approve    
+        run: terraform apply -input=false -auto-approve tfplan   
+
+      - name: terraform destroy plan
+        run: terraform plan -destroy -input=false -out=tfplan-destroy
 
       - name: Terraform destroy
-        run: terraform destroy -auto-approve
+        run: terraform apply -input=false -auto-approve tfplan-destroy
