@@ -17,7 +17,7 @@ module "key_vault" {
 
 module "application_insights" {
     depends_on          = [module.resource_group]
-    source              = "../../modules/azurerm_application_insights"\
+    source              = "../../modules/azurerm_application_insights"
     application_insights_names = var.application_insights_names
 }
 

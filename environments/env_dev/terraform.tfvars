@@ -5,7 +5,7 @@ rg-names = {
     }
 }
 
-storage-account-names = {
+storage_account_names = {
   storage1 = {
     name                     = "kpmlopsstorage1"
     resource_group_name      = "kp-ml-rg1"
@@ -15,7 +15,7 @@ storage-account-names = {
   }
 }
 
-key-vault-names = {
+key_vault_names = {
   kv1 = {
     name                = "kpmlopskeyvault1"
     location            = "East US"
@@ -24,7 +24,7 @@ key-vault-names = {
   }
 }
 
-application-insights-names = {
+application_insights_names = {
   ai1 = {
     name                = "kpmlopsappinsights1"
     location            = "East US"
@@ -32,10 +32,13 @@ application-insights-names = {
   }
 }
 
-workspace-names = {
+workspace_names = {
   ws1 = {
     name                = "kpmlopsworkspace1"
     location            = "East US"
     resource_group_name = "kp-ml-rg1"
+    storage_account_name = "kpmlopsstorage1"
+    key_vault_name       = "kpmlopskeyvault1"
+    application_insights_name = "kpmlopsappinsights1"
   }
 }
