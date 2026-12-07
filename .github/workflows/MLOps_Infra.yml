@@ -16,7 +16,7 @@ permissions:
   
 jobs:
 
-  lint-and-scan:
+  Terraform_MLOps_infra_pipeline:
     runs-on: ubuntu-latest
     defaults:
       run:
@@ -52,3 +52,6 @@ jobs:
 
       - name: Terraform apply
         run: terraform apply -auto-approve    
+
+      - name: Terraform destroy
+        run: terraform destroy -auto-approve
